@@ -1,0 +1,8 @@
+{
+  "name": "MATHFIT – Daily Maths Workout",
+  "description": "A focused daily mental maths practice application for banking examinations covering tables, squares, cubes, powers, prime numbers, and fraction-percentage conversions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
